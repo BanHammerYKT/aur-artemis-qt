@@ -1,0 +1,23 @@
+pkgbase = artemis-qt-git
+	pkgdesc = GameStream client for PCs
+	pkgver = 0.6.7.dev.20250831.0017.afe2de7
+	pkgrel = 1
+	url = https://github.com/wjbeckett/artemis
+	arch = aarch64
+	arch = x86_64
+	license = GPL-3.0-or-later
+	makedepends = git
+	makedepends = vulkan-headers
+	depends = ffmpeg
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = qt6-svg
+	depends = sdl2_ttf
+	optdepends = libva-intel-driver: hardware acceleration for Intel GPUs GMA 4500 (2008) up to Coffee Lake (2017)
+	optdepends = intel-media-driver: hardware acceleration for Intel GPUs starting from Broadwell (2014) and newer (e.g. Intel Arc)
+	provides = artemis-qt
+	conflicts = artemis-qt
+	source = artemis-qt::git+https://github.com/wjbeckett/artemis.git
+	sha256sums = SKIP
+
+pkgname = artemis-qt-git
